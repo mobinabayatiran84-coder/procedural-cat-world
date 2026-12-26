@@ -4,7 +4,8 @@ Procedural 3D world simulation built with Blender Python (bpy) — play as a cat
 
 A work-in-progress 3D world simulation built with **Python** and the **Blender Python API (`bpy`)**. You play as a rigged cat exploring a procedurally generated coastal environment with a beach, ocean, jungle, a furnished house, people, and other animals.
 
-![WorldCat Preview](screenshots/worldcat_preview.png)
+![WorldCat Preview](<img width="1920" height="1080" alt="01" src="https://github.com/user-attachments/assets/23ce489c-af1e-416b-94a5-e462d8920219" />
+)
 
 ## ✨ Features (Current Prototype)
 - **Procedural Environment**
@@ -45,5 +46,3 @@ A work-in-progress 3D world simulation built with **Python** and the **Blender P
 *<img width="1920" height="1080" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/67950b06-297e-4d6c-a4f5-12dfc30a11a8" />
 *
 
-## 📄 License
-MIT (or your preferred license)
